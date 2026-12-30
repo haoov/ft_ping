@@ -11,6 +11,7 @@ Built as part of the 42 school network projects track.
 `ping` tests the reachability of a host over an IP network by sending **ICMP
 Echo Request** packets and waiting for **ICMP Echo Reply** responses.
 Each round trip is timed to measure network latency.
+This is a test of groove
 
 ```
 ft_ping google.com
