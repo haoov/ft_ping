@@ -30,6 +30,7 @@ struct ping p = {
 };
 
 int main(int argc, const char **argv) {
+	int i = 0;
 	signal(SIGINT, handle_sigint);
 	atexit(ping_exit);
 	parse_args(&p, argc, argv);
