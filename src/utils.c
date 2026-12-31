@@ -57,7 +57,8 @@ void print_help() {
 }
 
 void ping_no_args(struct ping *p) {
-	if (get_opt(p->opts, "help", 0)->val.intgr) {
+	if (get_opt(p->opts, "help", 0)->val.intgr
+		|| get_opt(p->opts, "usage", 0)->val.intgr) {
 		print_help();
 		exit(EXIT_SUCCESS);
 	}

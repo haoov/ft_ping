@@ -163,6 +163,10 @@ check "--version prints version string" \
     "$FT_PING --version" \
     "version"
 
+check "--usage prints usage" \
+    "$FT_PING --usage" \
+    "Usage:"
+
 # ═════════════════════════════════════════════════════════════════════════════
 section "3 · OUTPUT FORMAT"
 # ═════════════════════════════════════════════════════════════════════════════
