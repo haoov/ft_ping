@@ -159,6 +159,10 @@ check "-? prints usage" \
     "$FT_PING '-?'" \
     "Usage:"
 
+check "--help lists --ttl" \
+    "$FT_PING --help" \
+    "--ttl=NUMBER"
+
 check "--version prints version string" \
     "$FT_PING --version" \
     "version"

@@ -54,6 +54,7 @@ void print_help() {
 	printf("  -p, --pattern=STRING      Use the specified pattern for the payload data.\n");
 	printf("  -q, --quiet               Quiet output.\n");
 	printf("  -s, --size=NUMBER         Specify the number of data bytes to be sent.\n");
+	printf("      --ttl=NUMBER          Set the IP time to live.\n");
 }
 
 void ping_no_args(struct ping *p) {
